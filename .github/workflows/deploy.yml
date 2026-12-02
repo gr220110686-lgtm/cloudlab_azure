@@ -12,6 +12,9 @@ jobs:
       - name: Descargar codigo fuente
         uses: actions/checkout@v4
 
+      - name: Limpiar archivos internos antes de subir
+        run: rm -rf .git .github README.md .gitignore ejemplo-pipeline.yml.txt
+
       - name: Sincronizar archivos con Azure Blob Storage
         env:
           AZURE_STORAGE_KEY: ${{ secrets.AZURE_STORAGE_KEY }}
@@ -21,6 +24,4 @@ jobs:
             --account-key "$AZURE_STORAGE_KEY" \
             --destination '$web' \
             --source . \
-            --overwrite \
-            --pattern "*" \
-            --exclude-path ".git/*" ".github/*"
+            --overwrite

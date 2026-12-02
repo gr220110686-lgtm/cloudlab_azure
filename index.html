@@ -1,80 +1,63 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="CloudLab: demostración de un sitio estático desplegado en Microsoft Azure.">
-  <title>CloudLab | Práctica Azure</title>
-  <link rel="stylesheet" href="styles.css">
-  <script defer src="script.js"></script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pollería Doña Celia — Catálogo</title>
+  <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <header class="nav">
-    <a class="logo" href="#inicio">☁ CloudLab</a>
-    <nav>
-      <a href="#servicios">Servicios</a>
-      <a href="#proyecto">Proyecto</a>
-      <a href="#arquitectura">Arquitectura</a>
-    </nav>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand-block">
+        <span class="brand-tag">Servicio a domicilio</span>
+        <h1>Pollería Doña Celia</h1>
+        <p class="brand-meta">
+          Horario: Lunes a Domingo de 8:00 a.m. a 3:00 p.m. · Urbano Rosales #379
+        </p>
+      </div>
+      <div class="header-actions">
+        <a id="header-wa-btn" class="btn btn-wa" href="#" target="_blank" rel="noopener">
+          Pedir información por WhatsApp
+        </a>
+      </div>
+    </div>
   </header>
-  
-  <main id="inicio">
-    <section class="hero">
-      <span class="eyebrow">INGENIERÍA INFORMÁTICA · CÓMPUTO EN LA NUBE</span>
-      <h1>La nube comienza<br><em>cuando empieza a llover.</em></h1>
-      <p>Un sitio web estático de demostración publicado en Microsoft Azure mediante integración y despliegue continuos.</p>
-      <a class="primary" href="#servicios">Explorar tecnologías ↓</a>
+
+  <main class="container main-content">
+    <section class="controls-bar" aria-label="Filtros del catálogo">
+      <div class="search-box">
+        <input
+          type="search"
+          id="search-input"
+          placeholder="Buscar producto (ej. alas, pechuga, guisado...)"
+          aria-label="Buscar producto"
+        />
+      </div>
+      <div id="category-filters" class="category-filters" role="tablist" aria-label="Categorías"></div>
     </section>
 
-    <section class="wrap" id="servicios">
-      <p class="section-tag">TECNOLOGÍAS</p>
-      <h2>Herramientas de la práctica</h2>
-      <div class="cards">
-        <article class="card"><span>☁️</span><h3>Azure Blob Storage</h3><p>Hospedaje de contenido web con HTTPS mediante la función de sitio web estático.</p></article>
-        <article class="card"><span>🔀</span><h3>GitHub</h3><p>Historial de cambios y repositorio remoto del proyecto.</p></article>
-        <article class="card"><span>⚙️</span><h3>GitHub Actions</h3><p>Despliegue automático al actualizar la rama principal.</p></article>
+    <section aria-live="polite">
+      <div class="catalog-summary">
+        <span id="results-count">Mostrando productos</span>
       </div>
+      <div id="catalog-grid" class="catalog-grid"></div>
     </section>
-
-    <section class="wrap demo" id="proyecto">
-      <div>
-        <p class="section-tag">DEMOSTRACIÓN</p>
-        <h2>Una web funcional</h2>
-        <p>Este botón utiliza JavaScript. También permite comprobar que los archivos HTML, CSS y JS se han desplegado correctamente.</p>
-        <button id="contador" type="button">Haz clic aquí</button>
-        <p id="resultado" aria-live="polite">Clics registrados: 0</p>
-      </div>
-      <div class="status">
-        <span class="live">● Sitio de demostración</span>
-        <strong>CloudLab</strong>
-        <p style="color: #059669; font-weight: bold;">🚀 Versión Light Theme: 4.0</p>
-        <small>Se ha agregado una nueva sección de Arquitectura mediante CI/CD.</small>
-      </div>
-    </section>
-
-    <section class="wrap" id="arquitectura">
-      <p class="section-tag">FLUJO CI/CD</p>
-      <h2>Arquitectura del Despliegue</h2>
-      <div class="cards">
-        <article class="card">
-          <span>💻</span>
-          <h3>1. Desarrollo Local</h3>
-          <p>Edición de código en VS Code y control de versiones local usando Git.</p>
-        </article>
-        <article class="card">
-          <span>🔄</span>
-          <h3>2. GitHub Push</h3>
-          <p>Sincronización del repositorio e inicio automático del pipeline de Actions.</p>
-        </article>
-        <article class="card">
-          <span>🌐</span>
-          <h3>3. Nube Pública</h3>
-          <p>Actualización de los archivos en Azure Blob Storage en tiempo real.</p>
-        </article>
-      </div>
-    </section>
-
   </main>
-  <footer>Práctica de laboratorio · Sitio web estático en Azure · 2026</footer>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Pollería Doña Celia</strong>
+        <p>Urbano Rosales #379 · Lunes a Domingo de 8:00 a.m. a 3:00 p.m.</p>
+      </div>
+      <div class="footer-phones">
+        <p>Teléfono fijo: <a href="tel:3213875628">321-387-5628</a></p>
+        <p>WhatsApp: <a id="footer-wa-link" href="#" target="_blank" rel="noopener">321-103-6780</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>

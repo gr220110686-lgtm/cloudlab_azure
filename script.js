@@ -1,7 +1,7 @@
 const BUSINESS_INFO = {
   name: "Pollería Doña Celia",
   whatsappNumber: "523211036780",
-  defaultMessage: "Hola, me gustaría pedir información sobre Pollería Doña Celia."
+  defaultMessage: "Hola, me gustaría pedir información sobre sus productos."
 };
 
 const CATEGORIES = [
@@ -40,9 +40,8 @@ const PRODUCTS = [
   { id: 21, name: "Adobada de pollo para tacos", category: "Guisados", note: "Guisado listo para servir" },
   { id: 22, name: "Albóndigas de pollo", category: "Guisados", note: "Guisado casero" },
   { id: 23, name: "Sopa de arroz blanca y roja", category: "Guisados", note: "Arroz blanco o rojo" },
-  { id: 24, name: "Frijoles de la olla y guisados", category: "Guisados", note: "Frijoles y guisados del día" },
-
-  ];
+  { id: 24, name: "Frijoles de la olla y guisados", category: "Guisados", note: "Frijoles y guisados del día" }
+];
 
 let activeCategory = "Todos";
 let searchQuery = "";
@@ -108,7 +107,7 @@ function renderCatalog() {
     const card = document.createElement("article");
     card.className = "product-card";
 
-    const message = `Hola ${BUSINESS_INFO.name}, me gustaría pedir información sobre: ${product.name} (${product.category}).`;
+    const message = `Hola, me gustaría pedir información sobre ${product.name}.`;
     const waUrl = buildWhatsAppUrl(message);
 
     card.innerHTML = `

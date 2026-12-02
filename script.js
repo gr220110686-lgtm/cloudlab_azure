@@ -1,6 +1,6 @@
 const BUSINESS_INFO = {
   name: "Pollería Doña Celia",
-  whatsappNumber: "5213211036780", // WhatsApp: 321-103 6780
+  whatsappNumber: "523211036780",
   defaultMessage: "Hola, me gustaría pedir información sobre Pollería Doña Celia."
 };
 
@@ -8,8 +8,7 @@ const CATEGORIES = [
   "Todos",
   "Pollería",
   "Para Freír",
-  "Guisados",
-  "Abarrotes y Más"
+  "Guisados"
 ];
 
 const PRODUCTS = [
@@ -43,10 +42,7 @@ const PRODUCTS = [
   { id: 23, name: "Sopa de arroz blanca y roja", category: "Guisados", note: "Arroz blanco o rojo" },
   { id: 24, name: "Frijoles de la olla y guisados", category: "Guisados", note: "Frijoles y guisados del día" },
 
-  // Abarrotes y Más
-  { id: 25, name: "Baterías de Cocina", category: "Abarrotes y Más", note: "Ollas y sartenes" },
-  { id: 26, name: "Abarrotes, Fruta y Verdura Fresca", category: "Abarrotes y Más", note: "Surtimiento diario" }
-];
+  ];
 
 let activeCategory = "Todos";
 let searchQuery = "";

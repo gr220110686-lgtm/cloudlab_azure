@@ -17,8 +17,10 @@ jobs:
         with:
           inlineScript: |
             az storage blob upload-batch \
-              --account-name cloudlabstorage2026a \
+              --account-name polleriadonacelia \
+              --account-key "${{ secrets.AZURE_STORAGE_KEY }}" \
               --destination '$web' \
               --source . \
               --overwrite \
-              --connection-string "${{ secrets.AZURE_STORAGE_CONNECTION_STRING }}"
+              --pattern "*" \
+              --exclude-path ".git/*" --exclude-path ".github/*"

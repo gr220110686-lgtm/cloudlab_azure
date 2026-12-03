@@ -14,33 +14,31 @@ const CATEGORIES = [
 const PRODUCTS = [
   // Pollería
   { id: 1, name: "Pollo lavado", category: "Pollería", note: "Fresco del día" },
-  { id: 2, name: "Pollo entero", category: "Pollería", note: "Servicio a domicilio disponible" },
-  { id: 3, name: "Pollo en piezas", category: "Pollería", note: "Cortado al gusto" },
-  { id: 4, name: "Pierna y muslo", category: "Pollería", note: "Corte fresco" },
-  { id: 5, name: "Pechuga natural", category: "Pollería", note: "Corte fresco" },
+  { id: 2, name: "Pollo entero", category: "Pollería", note: "Servicio a domicilio disponible", image: "img/productos/pollo.png" },
+  { id: 3, name: "Pollo en piezas", category: "Pollería", note: "Cortado al gusto", image: "img/productos/piezas.png" },
+  { id: 4, name: "Pierna y muslo", category: "Pollería", note: "Corte fresco", image: "img/productos/piernamuslo.png" },
+  { id: 5, name: "Pechuga natural", category: "Pollería", note: "Corte fresco", image: "img/productos/pechugacruda.png" },
   { id: 6, name: "Molida", category: "Pollería", note: "Preparación al momento" },
 
   // Para Freír
   { id: 7, name: "Alas naturales", category: "Para Freír", note: "Listas para freír" },
   { id: 8, name: "Alas adobadas", category: "Para Freír", note: "Sazonadas con adobo" },
-  { id: 9, name: "Pechuga empanizada", category: "Para Freír", note: "Lista para freír" },
+  { id: 9, name: "Pechuga empanizada", category: "Para Freír", note: "Lista para freír", image: "img/productos/pechuga.png" },
   { id: 10, name: "Pollo tipo KFC", category: "Para Freír", note: "Crujiente y sazonado" },
-  { id: 11, name: "Nugget", category: "Para Freír", note: "Ideal para chicos y grandes" },
-  { id: 12, name: "Tender", category: "Para Freír", note: "Tiras de pollo para freír" },
-  { id: 13, name: "Boneless", category: "Para Freír", note: "Sin hueso, listos para freír" },
-  { id: 14, name: "Pechuga rellena o Cordon Blue", category: "Para Freír", note: "Especialidad para freír" },
-  { id: 15, name: "Papas de gajo", category: "Para Freír", note: "Corte gajo" },
-  { id: 16, name: "Papa lisa", category: "Para Freír", note: "Corte liso" },
-  { id: 17, name: "Papa ondulada", category: "Para Freír", note: "Corte ondulado" },
-  { id: 18, name: "Dedos de queso", category: "Para Freír", note: "Listos para freír" },
-  { id: 19, name: "Flautas", category: "Para Freír", note: "Listas para freír" },
-  { id: 20, name: "Nuggets - Bongles", category: "Para Freír", note: "Presentación para freír" },
+  { id: 11, name: "Nuggets - Bongles", category: "Para Freír", note: "Ideal para chicos y grandes", image: "img/productos/nuggets.jpg" },
+  { id: 12, name: "Tender", category: "Para Freír", note: "Tiras de pollo para freír", image: "img/productos/tenders.png" },
+  { id: 13, name: "Pechuga rellena o Cordon Blue", category: "Para Freír", note: "Especialidad para freír", image: "img/productos/pechugarellena.png" },
+  { id: 14, name: "Papas de gajo", category: "Para Freír", note: "Corte gajo", image: "img/productos/papagajo.png" },
+  { id: 15, name: "Papa lisa", category: "Para Freír", note: "Corte liso" },
+  { id: 16, name: "Papa ondulada", category: "Para Freír", note: "Corte ondulado" },
+  { id: 17, name: "Dedos de queso", category: "Para Freír", note: "Listos para freír", image: "img/productos/dedosqueso.jpg" },
+  { id: 18, name: "Flautas", category: "Para Freír", note: "Listas para freír" },
 
   // Guisados
-  { id: 21, name: "Adobada de pollo para tacos", category: "Guisados", note: "Guisado listo para servir" },
-  { id: 22, name: "Albóndigas de pollo", category: "Guisados", note: "Guisado casero" },
-  { id: 23, name: "Sopa de arroz blanca y roja", category: "Guisados", note: "Arroz blanco o rojo" },
-  { id: 24, name: "Frijoles de la olla y guisados", category: "Guisados", note: "Frijoles y guisados del día" }
+  { id: 19, name: "Adobada de pollo para tacos", category: "Guisados", note: "Guisado listo para servir" },
+  { id: 20, name: "Albóndigas de pollo", category: "Guisados", note: "Guisado casero" },
+  { id: 21, name: "Sopa de arroz blanca y roja", category: "Guisados", note: "Arroz blanco o rojo" },
+  { id: 22, name: "Frijoles de la olla y guisados", category: "Guisados", note: "Frijoles y guisados del día" }
 ];
 
 let activeCategory = "Todos";
@@ -112,9 +110,12 @@ function renderCatalog() {
 
     card.innerHTML = `
       <div>
-        <span class="product-category">${product.category}</span>
-        <h2 class="product-name">${product.name}</h2>
-        ${product.note ? `<p class="product-note">${product.note}</p>` : ""}
+        ${product.image ? `<img src="${product.image}" alt="${product.name}" class="product-image" loading="lazy">` : ""}
+        <div class="product-body">
+          <span class="product-category">${product.category}</span>
+          <h2 class="product-name">${product.name}</h2>
+          ${product.note ? `<p class="product-note">${product.note}</p>` : ""}
+        </div>
       </div>
       <div class="product-footer">
         <a class="btn btn-wa btn-card-wa" href="${waUrl}" target="_blank" rel="noopener">

@@ -43,6 +43,7 @@ const PRODUCTS = [
   { id: 22, name: "Frijoles de la olla y guisados", category: "Guisados", note: "", image: "img/productos/frijoles.png" },
 
   // Semillas y Granos
+  { id: 44, name: "Maiz precocido", category: "Semillas y Granos", note: "", image: "img/productos/maiz.jpg" },
   { id: 23, name: "Frijol Peruano Higuera", category: "Semillas y Granos", note: "", image: "img/productos/peruano.jpg" },
   { id: 24, name: "Frijol Peruano Bola", category: "Semillas y Granos", note: "", image: "img/productos/peruanobola.jpg" },
   { id: 25, name: "Frijol Chicharito", category: "Semillas y Granos", note: "" },

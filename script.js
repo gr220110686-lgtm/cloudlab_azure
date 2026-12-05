@@ -37,16 +37,39 @@ const PRODUCTS = [
   { id: 18, name: "Flautas", category: "Para Freír", note: "", image: "img/productos/flautas.png" },
 
   // Guisados
-  { id: 19, name: "Adobada de pollo para tacos", category: "Guisados", note: "Listo para servir" },
+  { id: 19, name: "Adobada de pollo para tacos", category: "Guisados", note: "Listo para servir", image: "img/productos/adobada.png" },
   { id: 20, name: "Albóndigas de pollo", category: "Guisados", note: "Guisado casero", image: "img/productos/albondigas.png" },
-  { id: 21, name: "Sopa de arroz blanca y roja", category: "Guisados", note: "" },
-  { id: 22, name: "Frijoles de la olla y guisados", category: "Guisados", note: "Guisados del día" },
+  { id: 21, name: "Sopa de arroz blanca y roja", category: "Guisados", note: "", image: "img/productos/arroz.png" },
+  { id: 22, name: "Frijoles de la olla y guisados", category: "Guisados", note: "", image: "img/productos/frijoles.png" },
+
+  // Semillas y Granos
+  { id: 23, name: "Frijol Peruano Higuera", category: "Semillas y Granos", note: "", image: "img/productos/peruano.jpg" },
+  { id: 24, name: "Frijol Peruano Bola", category: "Semillas y Granos", note: "", image: "img/productos/peruanobola.jpg" },
+  { id: 25, name: "Frijol Chicharito", category: "Semillas y Granos", note: "" },
+  { id: 26, name: "Frijol Azufrado", category: "Semillas y Granos", note: "" },
+  { id: 27, name: "Frijol Texano", category: "Semillas y Granos", note: "", image: "img/productos/tejano.jpg" },
+  { id: 28, name: "Frijol Bayo Berrendo", category: "Semillas y Granos", note: "", image: "img/productos/bayo.jpg" },
+  { id: 29, name: "Lentejas", category: "Semillas y Granos", note: "" },
+  { id: 30, name: "Flor de Jamaica", category: "Semillas y Granos", note: "", image: "img/productos/jamaica.jpg" },
+  { id: 31, name: "Chile Seco Yahualica", category: "Semillas y Granos", note: "", image: "img/productos/yahualica.jpg" },
+  { id: 32, name: "Chile Seco Japonés", category: "Semillas y Granos", note: "" },
+  { id: 33, name: "Chile Nopalero", category: "Semillas y Granos", note: "" },
+  { id: 34, name: "Chile Chilaca", category: "Semillas y Granos", note: "" },
+  { id: 35, name: "Chile Guajón", category: "Semillas y Granos", note: "" },
+  { id: 36, name: "Chile Pasilla Ancho", category: "Semillas y Granos", note: "" },
+  { id: 37, name: "Chile Pasilla Largo", category: "Semillas y Granos", note: "" },
+  { id: 38, name: "Chile Pasilla Corita", category: "Semillas y Granos", note: "" },
 
   // Aderezos y Salsas
-  { id: 23, name: "Ranch", category: "Aderezos y Salsas", note: "", image: "img/productos/ranch.png" },
-  { id: 24, name: "Mango Habanero", category: "Aderezos y Salsas", note: "", image: "img/productos/mango.png" },
-  { id: 25, name: "BBQ", category: "Aderezos y Salsas", note: "", image: "img/productos/bbq.png" },
-  { id: 26, name: "Lemon Pepper", category: "Aderezos y Salsas", note: "", image: "img/productos/limon.png" }
+  { id: 39, name: "Blanca Piquín Limón", category: "Aderezos y Salsas", note: "Presentaciones: 220 g y 445 g", image: "img/productos/piquinlimon.jpg" },
+  { id: 40, name: "Mango Habanero", category: "Aderezos y Salsas", note: "Presentaciones: 291 g, 570 g y 4.3 kg", image: "img/productos/mango.jpg" },
+  { id: 41, name: "Ranch Extra Cremoso", category: "Aderezos y Salsas", note: "Presentaciones: 242 g, 460 g y 3.4 Kg", image: "img/productos/ranch.jpg" },
+  { id: 42, name: "Tamarindo Habanero", category: "Aderezos y Salsas", note: "Presentación: 270 g y 4.05 Kg", image: "img/productos/tamarindohabanero.jpg" },
+  { id: 43, name: "Hot BBQ", category: "Aderezos y Salsas", note: "Presentación: 580 g y 4.4 Kg", image: "img/productos/hotbbq.jpg" },
+  { id: 44, name: "Ranch Habanero", category: "Aderezos y Salsas", note: "Presentación: 235 g", image: "img/productos/ranchhabanero.jpg" },
+  { id: 45, name: "Buffalo", category: "Aderezos y Salsas", note: "Presentación: 500 g", image: "img/productos/buffalo.jpg" },
+  { id: 46, name: "Lemon Pepper", category: "Aderezos y Salsas", note: "Presentación: 490 g y 3.7 Kg", image: "img/productos/lemon.jpg" },
+  { id: 43, name: "Smoky BBQ", category: "Aderezos y Salsas", note: "Presentación: 265 g", image: "img/productos/smoky.jpg" }
 ];
 
 let activeCategory = "Todos";

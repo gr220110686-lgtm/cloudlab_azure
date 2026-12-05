@@ -15,32 +15,38 @@ const CATEGORIES = [
 
 const PRODUCTS = [
   // Pollería
-  { id: 1, name: "Pollo entero", category: "Pollería", note: "Servicio a domicilio disponible", image: "img/productos/pollo.png" },
-  { id: 2, name: "Menudencia", category: "Pollería", note: "Servicio a domicilio disponible", image: "img/productos/menudencia.jpeg" },
+  { id: 1, name: "Pollo entero", category: "Pollería", note: "", image: "img/productos/pollo.png" },
+  { id: 2, name: "Menudencia", category: "Pollería", note: "", image: "img/productos/menudencia.jpeg" },
   { id: 3, name: "Pollo en piezas", category: "Pollería", note: "Cortado al gusto", image: "img/productos/piezas.png" },
-  { id: 4, name: "Pierna y muslo", category: "Pollería", note: "Corte fresco", image: "img/productos/piernamuslo.png" },
-  { id: 5, name: "Pechuga natural", category: "Pollería", note: "Corte fresco", image: "img/productos/pechugacruda.png" },
+  { id: 4, name: "Pierna y muslo", category: "Pollería", note: "", image: "img/productos/piernamuslo.png" },
+  { id: 5, name: "Pechuga natural", category: "Pollería", note: "", image: "img/productos/pechugacruda.png" },
   { id: 6, name: "Molida", category: "Pollería", note: "Preparación al momento", image: "img/productos/molida.jpeg" },
 
   // Para Freír
-  { id: 7, name: "Alas naturales", category: "Para Freír", note: "Listas para freír", image: "img/productos/alitas.png" },
+  { id: 7, name: "Alas naturales", category: "Para Freír", note: "", image: "img/productos/alitas.png" },
   { id: 8, name: "Alas adobadas", category: "Para Freír", note: "Sazonadas con adobo", image: "img/productos/alitasado.png" },
-  { id: 9, name: "Pechuga empanizada", category: "Para Freír", note: "Lista para freír", image: "img/productos/pechuga.png" },
+  { id: 9, name: "Pechuga empanizada", category: "Para Freír", note: "", image: "img/productos/pechuga.png" },
   { id: 10, name: "Pollo tipo KFC", category: "Para Freír", note: "Crujiente y sazonado", image: "img/productos/kfc.png" },
-  { id: 11, name: "Nuggets - Bongles", category: "Para Freír", note: "Ideal para chicos y grandes", image: "img/productos/nuggets.jpg" },
-  { id: 12, name: "Tender", category: "Para Freír", note: "Tiras de pollo para freír", image: "img/productos/tenders.png" },
-  { id: 13, name: "Pechuga rellena o Cordon Blue", category: "Para Freír", note: "Especialidad para freír", image: "img/productos/pechugarellena.png" },
-  { id: 14, name: "Papas de gajo", category: "Para Freír", note: "Corte gajo", image: "img/productos/papagajo.png" },
-  { id: 15, name: "Papa lisa", category: "Para Freír", note: "Corte liso", image: "img/productos/lisa.png" },
-  { id: 16, name: "Papa ondulada", category: "Para Freír", note: "Corte ondulado", image: "img/productos/ondulada.png" },
-  { id: 17, name: "Dedos de queso", category: "Para Freír", note: "Listos para freír", image: "img/productos/dedosqueso.jpg" },
-  { id: 18, name: "Flautas", category: "Para Freír", note: "Listas para freír", image: "img/productos/flautas.png" },
+  { id: 11, name: "Nuggets - Bongles", category: "Para Freír", note: "", image: "img/productos/nuggets.jpg" },
+  { id: 12, name: "Tender", category: "Para Freír", note: "Tiras de pollo", image: "img/productos/tenders.png" },
+  { id: 13, name: "Pechuga rellena o Cordon Blue", category: "Para Freír", note: "", image: "img/productos/pechugarellena.png" },
+  { id: 14, name: "Papas de gajo", category: "Para Freír", note: "", image: "img/productos/papagajo.png" },
+  { id: 15, name: "Papa lisa", category: "Para Freír", note: "", image: "img/productos/lisa.png" },
+  { id: 16, name: "Papa ondulada", category: "Para Freír", note: "", image: "img/productos/ondulada.png" },
+  { id: 17, name: "Dedos de queso", category: "Para Freír", note: "", image: "img/productos/dedosqueso.jpg" },
+  { id: 18, name: "Flautas", category: "Para Freír", note: "", image: "img/productos/flautas.png" },
 
   // Guisados
-  { id: 19, name: "Adobada de pollo para tacos", category: "Guisados", note: "Guisado listo para servir" },
+  { id: 19, name: "Adobada de pollo para tacos", category: "Guisados", note: "Listo para servir" },
   { id: 20, name: "Albóndigas de pollo", category: "Guisados", note: "Guisado casero", image: "img/productos/albondigas.png" },
-  { id: 21, name: "Sopa de arroz blanca y roja", category: "Guisados", note: "Arroz blanco o rojo" },
-  { id: 22, name: "Frijoles de la olla y guisados", category: "Guisados", note: "Frijoles y guisados del día" }
+  { id: 21, name: "Sopa de arroz blanca y roja", category: "Guisados", note: "" },
+  { id: 22, name: "Frijoles de la olla y guisados", category: "Guisados", note: "Guisados del día" },
+
+  // Aderezos y Salsas
+  { id: 23, name: "Ranch", category: "Aderezos y Salsas", note: "", image: "img/productos/ranch.png" },
+  { id: 24, name: "Mango Habanero", category: "Aderezos y Salsas", note: "", image: "img/productos/mango.png" },
+  { id: 25, name: "BBQ", category: "Aderezos y Salsas", note: "", image: "img/productos/bbq.png" },
+  { id: 26, name: "Lemon Pepper", category: "Aderezos y Salsas", note: "", image: "img/productos/limon.png" }
 ];
 
 let activeCategory = "Todos";

@@ -37,7 +37,7 @@ const PRODUCTS = [
   { id: 18, name: "Flautas", category: "Para Freír", note: "", image: "img/productos/flautas.png" },
 
   // Guisados
-  { id: 19, name: "Adobada de pollo para tacos", category: "Guisados", note: "Listo para servir", image: "img/productos/adobada.png" },
+  { id: 19, name: "Adobada de pollo para tacos", category: "Guisados", note: "Listo para servir", image: "img/productos/Adobada.png" },
   { id: 20, name: "Albóndigas de pollo", category: "Guisados", note: "Guisado casero", image: "img/productos/albondigas.png" },
   { id: 21, name: "Sopa de arroz blanca y roja", category: "Guisados", note: "", image: "img/productos/arroz.png" },
   { id: 22, name: "Frijoles de la olla y guisados", category: "Guisados", note: "", image: "img/productos/frijoles.png" },

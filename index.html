@@ -33,15 +33,28 @@
 
   <main class="container main-content">
     <section class="controls-bar" aria-label="Filtros del catálogo">
+      <div
+        id="department-tabs"
+        class="department-tabs"
+        role="tablist"
+        aria-label="Departamentos"
+      ></div>
+
       <div class="search-box">
         <input
           type="search"
           id="search-input"
-          placeholder="Buscador de producto)"
+          placeholder="Buscador de producto"
           aria-label="Buscar producto"
         />
       </div>
-      <div id="category-filters" class="category-filters" role="tablist" aria-label="Categorías"></div>
+
+      <div
+        id="category-filters"
+        class="category-filters"
+        role="tablist"
+        aria-label="Categorías"
+      ></div>
     </section>
 
     <section aria-live="polite">
@@ -64,7 +77,7 @@
       </div>
     </div>
   </footer>
-  
+
   <script src="script.js"></script>
 </body>
 </html>

@@ -124,7 +124,7 @@ body {
   background-color: var(--color-wa-hover);
 }
 
-/* Controles de búsqueda y categorías */
+/* Controles de pestañas, búsqueda y categorías */
 .main-content {
   padding: 24px 0 40px;
 }
@@ -136,6 +136,47 @@ body {
   padding: 16px;
   margin-bottom: 20px;
   box-shadow: var(--shadow-card);
+}
+
+.department-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding-bottom: 14px;
+  margin-bottom: 14px;
+  border-bottom: 1px solid var(--color-borde);
+}
+
+.dept-tab {
+  padding: 10px 18px;
+  border-radius: var(--radius-sm);
+  border: 2px solid var(--color-verde-medio);
+  background-color: var(--color-fondo);
+  color: var(--color-verde-oscuro);
+  font-weight: 700;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: all 0.18s ease;
+}
+
+.dept-tab:hover:not(:disabled) {
+  background-color: rgba(46, 112, 41, 0.1);
+}
+
+.dept-tab.active {
+  background-color: var(--color-verde-medio);
+  color: #ffffff;
+  border-color: var(--color-verde-medio);
+  box-shadow: 0 3px 8px rgba(46, 112, 41, 0.22);
+}
+
+.dept-tab.disabled,
+.dept-tab:disabled {
+  opacity: 0.6;
+  border-style: dashed;
+  cursor: not-allowed;
+  background-color: var(--color-fondo);
+  color: var(--color-texto-muted);
 }
 
 .search-box input {
